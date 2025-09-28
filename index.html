@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dice Game</title>
+  <link rel="stylesheet" href="style.css">
+  
+  </head>
+<body>
+    
+  <div class="card" role="region"label="Dice game">
+    <h1>Let,s Play</h1>
+    <p class="sub">Click Roll or press <span class="kbd">Space</span>. Highest number wins.</p>
+
+    <div class="board" aria-live="polite">
+      <div class="die-wrap">
+        <div class="label">Player 1</div>
+        <div id="die1" class="die"label="Player 1 die">⚄</div>
+      </div>
+      <div class="die-wrap">
+        <div class="label">Player 2</div>
+        <div id="die2" class="die"label="Player 2 die">⚂</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="left">
+        <button id="rollBtn" type="button"label="Roll the dice">Roll 🎲</button>
+        <button id="resetBtn" type="button"label="Reset the game" style="background:#fff">Reset</button>
+      </div>
+      <div class="right">
+        <span class="result" id="result">Ready.</span>
+        <span class="score" title="Round wins">
+          Player1: <strong id="p1Score">0</strong>
+          ·
+          Player2: <strong id="p2Score">0</strong>
+        </span>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+  </body>
+  </html>
